@@ -14,7 +14,7 @@
   
 　　　　 [remi](https://github.com/kingofalejandro) 　  [john](https://github.com/gentlehands) 　 [rui](https://github.com/rooielle) 　  [june](https://github.com/chilliwoo)　 ♡
   
-　　　　  [zane](https://github.com/jayIad) 　  [pav](https://github.com/teufeI) 　  [nico](https://github.com/sIeepingwithsirens) 　  [tomz](https://github.com/Acesteroid)
+　　　　  [zane](https://github.com/fIameo) 　  [pav](https://github.com/teufeI) 　  [nico](https://github.com/sIeepingwithsirens) 　  [tomz](https://github.com/Acesteroid)
 
 　　　　  [yvo](https://github.com/yvoisen) 　  [tes](https://github.com/piehiker) 　  [fei](https://github.com/100bottlesofglue) 　  [toki](https://github.com/Orcapaint)
 
