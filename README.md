@@ -12,7 +12,7 @@
 　　　　<details>
  　　　　 <summary>friends</summary>
   
-　　　　 [remi](https://github.com/kingofalejandro) 　  [john](https://github.com/gentlehands) 　 [rui](https://github.com/rooielle) 　  [june](https://github.com/chilliwoo)　 ♡
+　　　　 [bff remi  ♡ ](https://github.com/kingofalejandro) 　  [john](https://github.com/gentlehands) 　 [rui](https://github.com/rooielle) 　  [june](https://github.com/chilliwoo)　
   
 　　　　  [zane](https://github.com/fIameo) 　  [pav](https://github.com/teufeI) 　  [nico](https://github.com/sIeepingwithsirens) 　  [tomz](https://github.com/Acesteroid)
 
