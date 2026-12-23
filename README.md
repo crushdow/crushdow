@@ -12,7 +12,7 @@
 　　　　<details>
  　　　　 <summary>friends</summary>
   
-　　　　 [bff remi  ♡ ](https://github.com/kingofalejandro) 　  [john](https://github.com/gentlehands) 　 [rui](https://github.com/rooielle) 　  [june](https://github.com/chilliwoo)　
+　　　　 [bff remi  ](https://github.com/kingofalejandro) 　  
   
 　　　　  [zane](https://github.com/fIameo) 　  [pav](https://github.com/teufeI) 　  [nico](https://github.com/sIeepingwithsirens) 　  [tomz](https://github.com/Acesteroid)
 
@@ -20,7 +20,7 @@
 
 　　　　  [theo](https://github.com/theothegrapelover)  　  [kas](https://github.com/x2Parr0t)  　  [elv](https://github.com/LV-VL4)  　  [khane](https://github.com/Khanthemane)  　   [keo](https://github.com/starsour)
          
-   ⁺ green names
+   ⁺ green names if u wanna be added lmk
 　　　　
     </details>
 
